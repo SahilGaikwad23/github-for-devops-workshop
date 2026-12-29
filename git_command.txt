@@ -97,4 +97,19 @@
   98 git add ....                                                                                                                                                                      
   99 git log --all -p |...                                                                                                                                                             
  100 git push origin main                                                                                                                                                              
-                                                                                                                                                          
+   102 git push origin main                                                                                                                                                              
+ 103 git status                                                                                                                                                                        
+ 104 git add.                                                                                                                                                                          
+ 105 git add .                                                                                                                                                                         
+ 106 git commit -m "added new commands"                                                                                                                                                
+ 107 git push origin main                                                                                                                                                              
+ 108 Select-String -Path git_command.txt -Pattern 'gh[pousr]_[A-Za-z0-9_]+' |...                                                                                                       
+ 109 $file = "git_command.txt"...                                                                                                                                                      
+ 110 Select-String -Path git_command.txt -Pattern 'gh[pousr]_[A-Za-z0-9_]+'                                                                                                            
+ 111 git add ....                                                                                                                                                                      
+ 112 git push origin main                                                                                                                                                              
+ 113 git status                                                                                                                                                                        
+ 114 git add.                                                                                                                                                                          
+ 115 git add .                                                                                                                                                                         
+ 116 git commit -m "git_command.txt and testing.py"                                                                                                                                    
+ 117 git push origin main                                                                                                                                                            
