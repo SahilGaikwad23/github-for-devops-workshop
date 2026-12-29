@@ -110,6 +110,8 @@
  112 git push origin main                                                                                                                                                              
  113 git status                                                                                                                                                                        
  114 git add.                                                                                                                                                                          
- 115 git add .                                                                                                                                                                         
+ 115 git add .   
+
+ this some new changes i have done
  116 git commit -m "git_command.txt and testing.py"                                                                                                                                    
  117 git push origin main                                                                                                                                                            
