@@ -1,0 +1,58 @@
+﻿2 rm test                                                                                                                                                                           
+   3 get init                                                                                                                                                                          
+   4 get status                                                                                                                                                                        
+   5 git status                                                                                                                                                                        
+   6 git init                                                                                                                                                                          
+   7 git status                                                                                                                                                                        
+   8 git add testing.py                                                                                                                                                                
+   9 git status                                                                                                                                                                        
+  10 git rm --cached                                                                                                                                                                   
+  11 git status                                                                                                                                                                        
+  12 git rm --cached testing.py                                                                                                                                                        
+  13 git status                                                                                                                                                                        
+  14 git .add                                                                                                                                                                          
+  15 git add.                                                                                                                                                                          
+  16 git add .                                                                                                                                                                         
+  17 git status                                                                                                                                                                        
+  18 git commit -m "adding testing files"                                                                                                                                              
+  19 git status                                                                                                                                                                        
+  20 git commit -m added "testing files"                                                                                                                                               
+  21 git commit -m "added testing files"                                                                                                                                               
+  22 git config --global user.name "Sahil Gaikwad"                                                                                                                                     
+  23 git config --global user.email "your-github-email@gmail.com"                                                                                                                      
+  24 git add ....                                                                                                                                                                      
+  25 git status                                                                                                                                                                        
+  26 rm testing.py                                                                                                                                                                     
+  27 git status                                                                                                                                                                        
+  28 git rstore testing.py                                                                                                                                                             
+  29 git restore testing.py                                                                                                                                                            
+  30 ls                                                                                                                                                                                
+  31 git status                                                                                                                                                                             
+  32 history                                                                                                                                                                           
+  33 git status                                                                                                                                                                        
+  34 git add .                                                                                                                                                                         
+  35 git status                                                                                                                                                                        
+  36 git commit -m "added git_command.txt"                                                                                                                                             
+  37 git status                                                                                                                                                                        
+  38 git remote add origin https://github.com/SahilGaikwad23/github-for-devops-workshop.git                                                                                            
+  39 git remote -v                                                                                                                                                                     
+  40 git push origin master                                                                                                                                                            
+  41 git remote set-url origin -v https://YOUR_GITHUB_TOKEN                                                                                                     
+  42 git remote set-url origin -v https://YOUR_GITHUB_TOKEN@github.com/SahilGaikwad23/github-for-devops-workshop.git                                            
+  43 git remote set-url origin -v https://YOUR_GITHUB_TOKEN@github.com/SahilGaikwad23/github-for-devops-workshop.git                                            
+  44 git remote set-url origin https://github.com/SahilGaikwad23/github-for-devops-workshop.git                                                                                        
+  45 git remote -v                                                                                                                                                                     
+  46 git push -u origin main                                                                                                                                                           
+  47 git remote set-url origin -v https://YOUR_GITHUB_TOKEN@github.com/SahilGaikwad23/github-for-devops-workshop.gitgit add ....                                
+  48 git branch -M main                                                                                                                                                                
+  49 git push -u origin main                                                                                                                                                           
+  50 git remote set-url origin -v https://YOUR_GITHUB_TOKEN@github.com/SahilGaikwad23/github-for-devops-workshop.gitgit add ....                                
+  51 git remote-v                                                                                                                                                                      
+  52 git remote -v                                                                                                                                                                     
+  53 git push origin master                                                                                                                                                            
+  54 git status                                                                                                                                                                        
+  55 git branch --show-current                                                                                                                                                         
+  56 git log --oneline                                                                                                                                                                 
+  57 git add .                                                                                                                                                                         
+  58 git commit -m "Initial commit - DevOps workshop"                                                                                                                                  
+  59 git push -u origin main                                                                                                                                                           
