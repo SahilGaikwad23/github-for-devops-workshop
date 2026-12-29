@@ -55,4 +55,46 @@
   56 git log --oneline                                                                                                                                                                 
   57 git add .                                                                                                                                                                         
   58 git commit -m "Initial commit - DevOps workshop"                                                                                                                                  
-  59 git push -u origin main                                                                                                                                                           
+  59 git push -u origin main 
+  60 history                                                                                                                                                                           
+  61 git add .                                                                                                                                                                         
+  62 git commit -m "added git_command.txt"                                                                                                                                             
+  63 git status                                                                                                                                                                        
+  64 git status                                                                                                                                                                        
+  65 git commit -m "added new commands"                                                                                                                                                
+  66 git remote set-url origin -v https://YOUR_GITHUB_TOKEN@github.com/SahilGaikwad23/github-for-devops-workshop.gitgit add ....                                
+  67 git commit -m "added testing files"                                                                                                                                               
+  68 ls                                                                                                                                                                                
+  69 get status                                                                                                                                                                        
+  70 git status                                                                                                                                                                        
+  71 git init                                                                                                                                                                          
+  72 git status                                                                                                                                                                        
+  73 git add testing.py                                                                                                                                                                
+  74 git commit -m "adding testing files"                                                                                                                                              
+  75 git commit -m "adding git_command.txt"                                                                                                                                            
+  76 git add git_command.txt                                                                                                                                                           
+  77 ls                                                                                                                                                                                
+  78 ls                                                                                                                                                                                
+  79 git commit -m "adding git_command.txt"                                                                                                                                            
+  80 git status                                                                                                                                                                        
+  81 git remote -v                                                                                                                                                                     
+  82  git remote set-url origin -v https://YOUR_GITHUB_TOKEN@github.com/SahilGaikwad23/github-for-devops-workshop.gitgit add ....                               
+  83 git push origin master                                                                                                                                                            
+  84 git add .                                                                                                                                                                         
+  85 git status                                                                                                                                                                        
+  86 git commit -m "Added Git commands and testing Python file"                                                                                                                        
+  87 git push origin main                                                                                                                                                              
+  88 Get-ChildItem -Recurse -File -Exclude .git |...                                                                                                                                   
+  89 git add ....                                                                                                                                                                      
+  90 git push origin main                                                                                                                                                              
+  91 git push origin main                                                                                                                                                              
+  92 git log --all -p |...                                                                                                                                                             
+  93 git log --all --format="COMMIT %h" -G "gh[pousr]_[A-Za-z0-9_]+" --name-only                                                                                                       
+  94 git push origin main                                                                                                                                                              
+  95 git log --all --format="COMMIT %h" -G "gh[pousr]_[A-Za-z0-9_]+" --name-only                                                                                                       
+  96 $file = "git_command.txt"...                                                                                                                                                      
+  97 Select-String -Path git_command.txt -Pattern 'gh[pousr]_[A-Za-z0-9_]+'                                                                                                            
+  98 git add ....                                                                                                                                                                      
+  99 git log --all -p |...                                                                                                                                                             
+ 100 git push origin main                                                                                                                                                              
+                                                                                                                                                          
